@@ -68,6 +68,7 @@ The tests in `tests/` simulate a fault like the one seen on 20 October: |0⟩ re
 | `code/Test_run_hardware_2.py` | Code 2: qubit selection and control circuits |
 | `code/Test_run_hardware_3.py` | Code 3: candidate qubits, reference qubits, readout correction and a noise-model comparison |
 | `code/Calibration.py` | Reads the current readout errors for `ibm_kingston` |
+| `code/classical_grover.py` | Grover's search algorithm simulated with NumPy on a classical computer, for comparing classical and quantum search |
 | `tests/` | Simulator tests for Code 3, including a simulated readout fault |
 | `code/hardware_runs/` | Raw shots and metadata for Tests 5 and 6 |
 | `docs/` | Figures |
