@@ -60,6 +60,12 @@ Measurement twirling is deliberately left off, because it would push Experiment 
 
 The tests in `tests/` simulate a fault like the one seen on 20 October: |0⟩ read as 1 in 40% of shots. They check that Code 3 detects the fault, avoids that qubit, and that readout correction recovers 50/50. Code 3 has been tested on simulators only and has not yet run on hardware.
 
+## Classical simulation of Grover's search
+
+`code/classical_grover.py` simulates Grover's search algorithm with NumPy on an ordinary computer, as the starting point for comparing classical and quantum search. The full write-up, with figures, a comparison with linear and random search, and further reading, is in [docs/classical_grover/README.md](docs/classical_grover/README.md).
+
+![Amplitudes during Grover's search for one match among 16 items](docs/classical_grover/amplitude_steps.png)
+
 ## Repository layout
 
 | Path | Contents |
@@ -69,9 +75,10 @@ The tests in `tests/` simulate a fault like the one seen on 20 October: |0⟩ re
 | `code/Test_run_hardware_3.py` | Code 3: candidate qubits, reference qubits, readout correction and a noise-model comparison |
 | `code/Calibration.py` | Reads the current readout errors for `ibm_kingston` |
 | `code/classical_grover.py` | Grover's search algorithm simulated with NumPy on a classical computer, for comparing classical and quantum search |
+| `code/classical_grover_figures.py` | Makes the figures for the classical Grover write-up |
 | `tests/` | Simulator tests for Code 3, including a simulated readout fault |
 | `code/hardware_runs/` | Raw shots and metadata for Tests 5 and 6 |
-| `docs/` | Figures |
+| `docs/` | Figures, and the classical Grover write-up in `docs/classical_grover/` |
 
 Raw shot files for Tests 1–4 aren't included yet. The counts above come from IBM's job records.
 
